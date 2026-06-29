@@ -1,6 +1,6 @@
 void main() {
   List<String> subjects = [
-    'System Analysis',
+    'Computer',
     'Mobile Application',
     'Blockchain',
   ];
@@ -13,10 +13,27 @@ void main() {
 
   print('---');
 
-  Map<String, int> studentScores = {'System Analysis': 86, 'Blockchain': 56};
-  print('score for Sysem Analysis: $studentScores(Sysem Analysis');
-  studentScores['Blockchain'] = 56;
+  Map<String, int> studentScores = {'Computer': 63, 'Blockchain': 49};
+  print('score for Computer: ${studentScores['Computer']}');
+  studentScores['Blockchain'] = 49;
   print('Updated scores: $studentScores');
   print('All subjects in map: ${studentScores.keys}');
   print('All scores in map: ${studentScores.values}');
+  
+  print('--- ');
+  
+  studentScores.forEach((subject, score){
+    if (subject.toLowerCase().contains('a')){
+      print('Subject: $subject | Score: $score');
+    }
+   
+  });
+  
+  print('---');
+  
+  studentScores.forEach((subject, score){
+   if (score > 50){
+      print('Subject: $subject | Score: $score');
+    }
+  });
 }
